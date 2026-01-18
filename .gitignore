@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs (generated files)
+outputs/*.csv
+outputs/*.json
+outputs/*.txt
+outputs/*.mp4
+outputs/*.wav
+outputs/temp/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
