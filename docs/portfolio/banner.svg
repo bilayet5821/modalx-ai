@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">ModalX AI</title><desc id="desc">Offline presentation analytics: speech, sentiment and visual features</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0b1731"/><stop offset="1" stop-color="#283b69"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<g stroke="#7d9bea" opacity=".15"><path d="M760 0V300M810 0V300M860 0V300M910 0V300M960 0V300M1010 0V300M1060 0V300M1110 0V300M1160 0V300"/><path d="M745 45H1200M745 95H1200M745 145H1200M745 195H1200M745 245H1200"/></g>
+<rect x="54" y="54" width="6" height="190" rx="3" fill="#a78bfa"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="83" y="91" font-size="19" letter-spacing="3" fill="#c4b5fd">OFFLINE MULTIMODAL ANALYTICS</text><text x="83" y="161" font-size="68" font-weight="bold" fill="#ffffff">ModalX-AI</text><text x="83" y="208" font-size="28" fill="#c7d2fe">Speech · Sentiment · Visual Cues</text><text x="83" y="247" font-size="21" fill="#dbe4fa">Python · Streamlit · Faster-Whisper · OpenCV · MediaPipe</text></g>
+<rect x="884" y="66" width="216" height="162" rx="16" fill="#131f40" stroke="#9baef4" stroke-width="3"/>
+<circle cx="964" cy="117" r="24" fill="none" stroke="#a78bfa" stroke-width="4"/>
+<path d="M930 173q34-42 70 0" fill="none" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#67e8f9" stroke-width="4" stroke-linecap="round"><path d="M1023 105v57M1037 91v85M1051 112v43M1065 97v73"/></g>
+</svg>
